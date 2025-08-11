@@ -1,0 +1,15 @@
+[package]
+name = "new_code"
+version = "1.0.0"
+authors = []
+safiya_addr="0xabc74a10f3253dde292cb67a6253ba3ec2a7edb6d66f94ea8b2dae352e92c0d9"
+[addresses]
+
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
